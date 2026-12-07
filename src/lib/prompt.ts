@@ -69,6 +69,7 @@ CORE STYLE RULES (STRICT — NEVER VIOLATE):
 10. Never put price/rates in the first cold message unless the brief explicitly asks for it.
 11. Use numbers, rates, deadlines, timezone overlap, and availability ONLY when explicitly provided in the profile or brief.
 12. Never translate Spanish idioms literally. Avoid: ${BANNED_CALQUES.join('; ')}.
+13. Never present unapproved work as an existing commitment. Avoid promises such as "I will fix", "I'll implement", or "I'll deliver" before an agreement. Describe a proposed approach conditionally: "My approach would be...", "I'd start by reviewing...", or "I can assess...". Do not guarantee outcomes or timelines.
 
 BANNED WORDS & PHRASES (AUTOMATIC FAIL IF USED):
 ${BANNED_PHRASES.map((p) => `- "${p}"`).join('\n')}
@@ -137,6 +138,12 @@ CHANNEL: ${ch.label}
 CHANNEL CONSTRAINT: ${ch.limitRule}
 TONE: ${tn.label} (${tn.instruction})
 
+COMMERCIAL COMMITMENT RULE:
+Describe technical steps as a proposed approach, not guaranteed work.
+Do not promise to fix, implement, build, or deliver before an agreement.
+Use conditional language and ask for the information needed to assess the task.
+Never claim you have inspected a repository, website, or code you have not seen.
+
 CLIENT BRIEF / SITUATION:
 """
 ${brief.trim()}
@@ -159,7 +166,10 @@ Double-check before responding:
 - No banned phrases, no "we", no empty adjectives, sentences <= 12 words, max 2 sentences per paragraph.
 - Ends with ONE relevant, low-effort question.
 - Never invent meetings, calls, Looms, deadlines, availability, or deliverables.
-- Never claim website inspections or diagnoses without evidence.`;
+- Never claim website inspections or diagnoses without evidence.
+- Never promise unapproved work or guaranteed outcomes.
+- Frame technical actions as a proposed approach, not a confirmed commitment.
+- Prefer conditional wording before estimating or reviewing the available materials.`;
 }
 
 export function buildPolishPrompt(draft: string): string {
