@@ -171,7 +171,10 @@ ${draft.trim()}
 """
 
 INSTRUCTIONS:
-1. Rewrite into natural US business English. Preserve the original intent and factual meaning. Follow all system rules. Do not invent experience, meetings, Looms, availability, deadlines, or deliverables. Keep the existing CTA intent; add only a neutral question when necessary.
+1. Rewrite into natural US business English. Preserve the original intent and EVERY material fact. Follow all system rules. Never invent experience, clients, metrics, skills, meetings, Looms, availability, deadlines, or deliverables.
+2. NEVER remove, hide, weaken, or omit factual limitations or negative statements to make the user sound more experienced. Explicitly preserve statements such as "I don't have paid client projects yet". Keep demo projects clearly identified as demos. Preserve material technical details, requests, and constraints such as repositories and screenshots.
+3. Do not turn an offer into a promise, a possibility into a commitment, or a question into a confirmed meeting. Keep the original CTA intent; add only a neutral question when necessary.
+4. Before returning JSON, compare the corrected version against the original. Verify that every material positive and negative fact remains present. If any fact is missing, rewrite the corrected version.
 2. Score how "translated from Spanish / AI-sounding" the ORIGINAL draft sounds from 0 to 100:
    - 0 = sounds 100% native US freelancer
    - 100 = heavily translated from Spanish or robotic/corporate AI
